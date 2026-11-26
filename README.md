@@ -33,7 +33,7 @@ Note that this can take several weeks to run on a single H100 Nvidia GPU, use a 
 
 We note that this repo contains a baseline copied from [this GitHub repo](https://github.com/swj0419/detect-pretrain-code-contamination) to implement the method by Shi for benchmark-level contamination in the [`code-contamination-detection`](code-contamination-detection) subfolder. Changes that were made were documented with the a comment starting with `# NOTE`, but we note that these changes were solely used to change data preprocessing procedures such that the evaluated benchmarks align with our contamination.
 
-After this, a postprocessing notebook located at [`notebooks/postprocessing.ipynb`](notebooks/postprocessing.ipynb) can be run to get our final results.
+After this, a postprocessing notebook located at [`notebooks/postprocess.ipynb`](notebooks/postprocess.ipynb) can be run to get our final results.
 
 ## Citation
 Please use the following citation to cite this repo or the associated paper:

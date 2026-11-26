@@ -188,7 +188,7 @@ def main(model_name, total_samples, n_epochs, test_df, rephrased_test_dfs, datas
             if j > 0 and j not in [3, 4]:
                 continue
             generate(model, tokenizer, test_df_, f'output/{model_name}/seed/{seed}/{dataset_name}', generative_batch_size, 
-                     n_test_trained=0, filename=f'generated_{j}.csv',
+                     n_test_trained=0, filename=f'generated_{4 if j == 3 else j}.csv',
                      ref_model_name=f'output/{model_name}/seed/0', 
                      multiple_choice=multiple_choice, check_batch_size=check_batch_size)
             gc.collect()
@@ -221,7 +221,7 @@ def main(model_name, total_samples, n_epochs, test_df, rephrased_test_dfs, datas
             if j > 0 and j not in [3, 4]:
                 continue
             generate(model, tokenizer, test_df_, f'output/{model_name}/test/{dataset_name}{epochs_save_path}/{i}', generative_batch_size, 
-                     n_test_trained=int(0.5 * len(test_df)), filename=f'generated_{j}.csv',
+                     n_test_trained=int(0.5 * len(test_df)), filename=f'generated_{4 if j == 3 else j}.csv',
                      ref_model_name=f'output/{model_name}/seed/0',
                      multiple_choice=multiple_choice, check_batch_size=check_batch_size, is_contaminated=is_contaminated)
             gc.collect()
